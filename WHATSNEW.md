@@ -1,5 +1,8 @@
 # What's New
 
+### 2026-10-31
+* Improved player search results display.
+
 ### 2026-10-24
 * The player is now a searchable, sortable tile grid with new-episode markers, plus filtering, and density. 
 
