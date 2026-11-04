@@ -1,5 +1,8 @@
 # What's New
 
+### 2026-11-04
+* Enhanced navigation from the Queue tab and player artwork.
+
 ### 2026-10-31
 * Improved player search results display.
 
