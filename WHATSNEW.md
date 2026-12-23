@@ -1,5 +1,9 @@
 # What's New
 
+### 2026-12-23
+* Improved sync login and added account protection.
+* Reliability improvements.
+
 ### 2026-11-04
 * Enhanced navigation from the Queue tab and player artwork.
 
